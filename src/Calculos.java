@@ -30,4 +30,9 @@ public class Calculos implements faceCalculadora{
         }
     }
 
+    @Override
+    public double raizQuadrada(double numero1){
+        return Math.sqrt(numero1);
+    }
+
 }
